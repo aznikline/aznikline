@@ -6,31 +6,31 @@ Building high-leverage open source contributions and personal technical assets.
 
 *Repos created in the last 7 days, ranked by star velocity (⚡ = stars/day).*
 
-- [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) `Rust` ⭐ 10,617 · 🔀 3,161 · ⚡ 2,225/day — VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps ...
-- [Reukix/Reloc](https://github.com/Reukix/Reloc) `Swift` ⭐ 3,959 · 🔀 1,008 · ⚡ 788/day — iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)
-- [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) `Python` ⭐ 3,124 · 🔀 317 · ⚡ 779/day — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on ...
-- [nexu-io/opengame](https://github.com/nexu-io/opengame) `TypeScript` ⭐ 4,056 · 🔀 619 · ⚡ 763/day — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, ...
-- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) `Python` ⭐ 4,080 · 🔀 620 · ⚡ 750/day — Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI ...
-- [Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) `C#` ⭐ 1,976 · 🔀 1 · ⚡ 635/day — Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.
-- [quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) `Python` ⭐ 1,937 · 🔀 1 · ⚡ 620/day — Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual ...
-- [hollow-445/windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager) `Haskell` ⭐ 1,832 · 🔀 1 · ⚡ 588/day — Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold ...
-- [Quill400/windows-image-viewer](https://github.com/Quill400/windows-image-viewer) `C++` ⭐ 1,817 · 🔀 1 · ⚡ 585/day — Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.
-- [fxceless/victory-fork](https://github.com/fxceless/victory-fork) `Rust` ⭐ 3,397 · 🔀 1,013 · ⚡ 566/day — Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.
+- [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver) `Rust` ⭐ 4,141 · 🔀 504 · ⚡ 992/day
+- [Wangdev0/ebti](https://github.com/Wangdev0/ebti) `TypeScript` ⭐ 1,160 · 🔀 131 · ⚡ 851/day — Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, ...
+- [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) `Python` ⭐ 3,678 · 🔀 359 · ⚡ 695/day — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on ...
+- [stonemillkeystone33/nsp-box-emulator-x64](https://github.com/stonemillkeystone33/nsp-box-emulator-x64) `Python` ⭐ 677 · 🔀 13 · ⚡ 572/day — NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator
+- [readmet3xt-lab/foxhound](https://github.com/readmet3xt-lab/foxhound) `Rust` ⭐ 2,805 · 🔀 416 · ⚡ 545/day — A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders ...
+- [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) `C` ⭐ 855 · 🔀 33 · ⚡ 436/day
+- [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) `Go` ⭐ 1,454 · 🔀 136 · ⚡ 404/day — Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机
+- [oatraven/pro-tools-audio-x64](https://github.com/oatraven/pro-tools-audio-x64) `Python` ⭐ 669 · 🔀 17 · ⚡ 385/day — Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools
+- [AttilaHuff/roblox-executor-x64](https://github.com/AttilaHuff/roblox-executor-x64) `Lua` ⭐ 635 · 🔀 12 · ⚡ 352/day — Roblox Executor, Roblox Roblox Executor PC, Roblox Keyless Luau Executor Cheat Hack, Roblox Executor Download
+- [sol1560/Captae](https://github.com/sol1560/Captae) `Rust` ⭐ 1,663 · 🔀 213 · ⚡ 313/day — Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI ...
 
 ## 📈 Rising This Month
 
 *Created in the last 30 days, excluding those already listed above.*
 
-- [Marvisak/VIctory](https://github.com/Marvisak/VIctory) `Rust` ⭐ 14,566 · 🔀 2,683 · ⚡ 2,128/day — An attempt at running GTA VI on PC
-- [xcl-dev/xcl](https://github.com/xcl-dev/xcl) `Rust` ⭐ 8,910 · 🔀 1,249 · ⚡ 898/day — Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system ...
-- [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) `JavaScript` ⭐ 7,876 · 🔀 238 · ⚡ 897/day — Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
-- [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) `Rust` ⭐ 11,965 · 🔀 992 · ⚡ 840/day — Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript ...
-- [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) `Rust` ⭐ 5,082 · 🔀 381 · ⚡ 556/day — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, ...
-- [libracoder/kiri](https://github.com/libracoder/kiri) `Rust` ⭐ 14,619 · 🔀 712 · ⚡ 521/day — A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative
-- [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) `C` ⭐ 4,844 · 🔀 259 · ⚡ 469/day — XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)
-- [janestreet/agent_skills](https://github.com/janestreet/agent_skills) ⭐ 12,498 · 🔀 856 · ⚡ 462/day — Agent skills
-- [Minireel/HGhub](https://github.com/Minireel/HGhub) `Rust` ⭐ 12,478 · 🔀 9,363 · ⚡ 459/day — Plug-in media player
-- [huami1314/GestaltX](https://github.com/huami1314/GestaltX) `Swift` ⭐ 9,165 · 🔀 2,789 · ⚡ 426/day — An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.
+- [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) `Rust` ⭐ 12,668 · 🔀 1,042 · ⚡ 816/day — Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript ...
+- [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) `JavaScript` ⭐ 8,076 · 🔀 244 · ⚡ 802/day — Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
+- [xcl-dev/xcl](https://github.com/xcl-dev/xcl) `Rust` ⭐ 8,962 · 🔀 1,236 · ⚡ 800/day — Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system ...
+- [Reukix/Reloc](https://github.com/Reukix/Reloc) `Swift` ⭐ 4,482 · 🔀 1,243 · ⚡ 710/day — iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)
+- [nexu-io/opengame](https://github.com/nexu-io/opengame) `TypeScript` ⭐ 4,543 · 🔀 697 · ⚡ 689/day — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, ...
+- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) `Assembly` ⭐ 4,593 · 🔀 713 · ⚡ 683/day — Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI ...
+- [ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy) `Python` ⭐ 4,448 · 🔀 944 · ⚡ 553/day — A continuation of Leonida, the Xbox > PC port interface for GTA VI
+- [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) `Rust` ⭐ 5,324 · 🔀 401 · ⚡ 511/day — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, ...
+- [janestreet/agent_skills](https://github.com/janestreet/agent_skills) ⭐ 13,760 · 🔀 942 · ⚡ 486/day — Agent skills
+- [Minireel/HGhub](https://github.com/Minireel/HGhub) `Rust` ⭐ 12,558 · 🔀 9,395 · ⚡ 441/day — Plug-in media player
 
 ## 📡 Resource Radar · 资源雷达
 
@@ -39,31 +39,31 @@ Building high-leverage open source contributions and personal technical assets.
 **🎁 真福利精选**
 
 - [【即将免费】Strange Antiquities](https://store.epicgames.com/zh-CN/p/e87a7fa33e704dedb97a9927f0750857)
-- [deepseek-v4.1-flash免费蹬，截止到今晚12点](https://t.me/s/nodeseekc/1046317)
-- [分享一个生图网站，无需登录](https://www.nodeloc.com/t/120140)
-- [【免费送】送一台NewNB tokyo-1C0.5G](https://t.me/s/nodeseekc/1046491)
-- [曝Diable加入BLG：Viper回国、阿水暂别后，S16冠军为何押注19岁的“韩版Uzi”](https://post.smzdm.com/p/a70gxrp9)
+- [客厅四人局，游戏只用买一份，手柄得一人一只](https://post.smzdm.com/p/a3mr99m7)
+- [12月网易云258天自取](https://bbs.nga.cn/read.php?tid=48019145)
+- [《我的世界：地下城 II》雪傀儡披风兑换码公开，同步Java及基岩版](https://keylol.com/t1056980-1-1)
+- [爱截图ios限免](https://www.nodeseek.com/post-1099120-1)
 
 **💰 好价速递**
 
-- [NQ+TQ 绿云年付3.2刀圣何塞](https://t.me/s/nodeseekc/1046732)
-- [[NQ]GreenCloudVPS: $3.20/yr](https://t.me/s/nodeseekc/1046717)
-- [Black Friday isn't over yet: Bandai Namco ...](https://gg.deals/deal/black-friday-isnt-over-yet-bandai-namco-titles-are-up-to-90-off-on-wingamestore)
-- [【NQ留档】Centrixnode 0.64刀](https://t.me/s/nodeseekc/1046739)
-- [《Thank You Bus Driver》骨折新史低 -75% ¥5.5](https://keylol.com/t1056846-1-1)
+- [京东买手机国补后还能再减300](https://t.me/s/nodeseekc/1049774)
+- [【26-12-02】《横跨方尖碑》《兽娘红茶馆》《薛定谔的电话》新史低 | 85款游戏折扣](https://keylol.com/t1056976-1-1)
+- [Baseus’ S2 4K wireless outdoor security camera ...](https://9to5toys.com/2026/12/01/baseus-s2-4k-wireless-outdoor-solar-security-camera)
+- [M5 MacBook Air still $400 off, but disappearing ...](https://9to5toys.com/2026/12/01/m5-macbook-air-still-best-deal)
+- [This compact Greenworks 1,900 PSI electric ...](https://9to5toys.com/2026/12/01/greenworks-1900-psi-electric-pressure-washer)
 
 **📦 开源推荐**
 
-- [自动化兑换ASUS Google AI Pro免费三个月 项目留档 （需要自备ASUS SN号）](https://www.nodeseek.com/post-1095063-1)
-- [CS 1.6"跑进"AutoCAD还能打Dust 2：这不是移植 ...](https://post.smzdm.com/p/am9oww2d)
-- [小米开源 4B 多模态模型 Xiaomi-Lens-0，为灵感球功能提供支持](https://www.ithome.com/1/034/580.htm)
-- [家里网速有多快？不用装 App，打开网页就能测](https://post.smzdm.com/p/a4q629qw)
-- [【开源推广】MSnip：仅 3 MB、常驻 0 CPU / 约 30 MB 内存的原生轻量 ...](https://linux.do/t/topic/3274097)
+- [亚马逊发布并开源 1.1 万亿参数的专家混合模型Amazon Ergo-1.0](https://linux.do/t/topic/3284051)
+- [DeepSeek 把昇腾上的生产推理代码开源了，基本对标B200。](https://t.me/s/nodeseekc/1049569)
+- [[开源] T3 Claude VPS，打通vps隔离环境的claude与电脑本地的开发环境](https://linux.do/t/topic/3282601)
+- [英伟达驱动里的软件锁被扒了：V100带宽+26%，4090还没人测过](https://post.smzdm.com/p/a4q6998x)
+- [【首个预览版发布】Oryn：或许是一款「美的不像实力派」的自部署云端Agent](https://linux.do/t/topic/3283234)
 
 **🔥 社区热词 (24h)**
 
-`中国` ×99 (+19) · `pro` ×81 (+29) · `cyber` ×64 (+55) · `monday` ×61 (+53) · `模型` ×65 (+42) · `手机` ×75 (+14) · `dartnode` ×66 (-15) · `游戏` ×65 (-11)
+`中国` ×102 (-12) · `pro` ×71 (-9) · `gemini` ×59 (+20) · `游戏` ×59 (-9) · `美国` ×54 (+6) · `vps` ×53 (+6) · `20x` ×43 (+22) · `流量` ×49 (+9)
 
 ---
 
-*This README is auto-generated by ghm on 2026-11-30 · GitHub trending via Search API · resource digest via [freebie-radar](https://github.com/ZiChuanLan/freebie-radar).*
+*This README is auto-generated by ghm on 2026-12-02 · GitHub trending via Search API · resource digest via [freebie-radar](https://github.com/ZiChuanLan/freebie-radar).*
