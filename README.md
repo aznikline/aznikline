@@ -6,31 +6,31 @@ Building high-leverage open source contributions and personal technical assets.
 
 *Repos created in the last 7 days, ranked by star velocity (⚡ = stars/day).*
 
-- [gamingwithhomie/larp](https://github.com/gamingwithhomie/larp) `HLSL` ⭐ 4,296 · 🔀 769 · ⚡ 3,694/day — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game ...
-- [wrong-nebula/forma](https://github.com/wrong-nebula/forma) `Rust` ⭐ 10,803 · 🔀 853 · ⚡ 2,790/day — A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
-- [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) `C++` ⭐ 4,145 · 🔀 257 · ⚡ 971/day — Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.
-- [rinbayconra1977/mit-institute-free-ai-api](https://github.com/rinbayconra1977/mit-institute-free-ai-api) ⭐ 1,453 · 🔀 31 · ⚡ 726/day — Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one ...
-- [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) ⭐ 1,424 · 🔀 4 · ⚡ 716/day — AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, ...
-- [openai/mcpfs](https://github.com/openai/mcpfs) `Rust` ⭐ 2,302 · 🔀 124 · ⚡ 492/day — MCP Filesystem Tools
-- [luka0x12/Lyra](https://github.com/luka0x12/Lyra) `Python` ⭐ 1,693 · 🔀 192 · ⚡ 451/day — A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the ...
-- [MiniMax-AI/MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4) ⭐ 1,083 · 🔀 44 · ⚡ 325/day
-- [RX-003/g1-multiline-research](https://github.com/RX-003/g1-multiline-research) `Python` ⭐ 938 · 🔀 423 · ⚡ 313/day — Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单
-- [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) `HTML` ⭐ 1,283 · 🔀 263 · ⚡ 250/day — 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）
+- [larpcity/larp](https://github.com/larpcity/larp) `HLSL` ⭐ 8,634 · 🔀 1,516 · ⚡ 3,764/day — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game ...
+- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) `Rust` ⭐ 12,475 · 🔀 999 · ⚡ 2,494/day — A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
+- [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) `JavaScript` ⭐ 2,089 · 🔀 201 · ⚡ 1,355/day — Game-Anything: Play Games. Learn Anything
+- [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) `C++` ⭐ 4,933 · 🔀 321 · ⚡ 914/day — Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.
+- [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows) `PowerShell` ⭐ 856 · 🔀 80 · ⚡ 519/day — Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.
+- [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) ⭐ 1,584 · 🔀 5 · ⚡ 508/day — AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, ...
+- [openai/mcpfs](https://github.com/openai/mcpfs) `Rust` ⭐ 2,907 · 🔀 159 · ⚡ 501/day — MCP Filesystem Tools
+- [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) `C++` ⭐ 1,193 · 🔀 101 · ⚡ 477/day
+- [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) `Lean` ⭐ 1,227 · 🔀 141 · ⚡ 404/day — Open collection of machine-checked mathematical and computer science formalizations in Lean 4
+- [xikhar/pixelcore](https://github.com/xikhar/pixelcore) `JavaScript` ⭐ 1,390 · 🔀 126 · ⚡ 373/day — An Agent Skill for making pixel art games and animations
 
 ## 📈 Rising This Month
 
 *Created in the last 30 days, excluding those already listed above.*
 
-- [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) `Rust` ⭐ 7,232 · 🔀 926 · ⚡ 825/day
-- [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) `Rust` ⭐ 14,581 · 🔀 1,241 · ⚡ 725/day — Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript ...
-- [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) `JavaScript` ⭐ 8,636 · 🔀 261 · ⚡ 589/day — Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
-- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) `Assembly` ⭐ 6,280 · 🔀 926 · ⚡ 555/day — Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 ...
-- [nexu-io/opengame](https://github.com/nexu-io/opengame) `TypeScript` ⭐ 5,768 · 🔀 883 · ⚡ 516/day — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, ...
-- [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) `Python` ⭐ 4,765 · 🔀 443 · ⚡ 482/day — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on ...
-- [Reukix/Reloc](https://github.com/Reukix/Reloc) `Swift` ⭐ 4,961 · 🔀 1,453 · ⚡ 455/day — iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)
-- [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) `Rust` ⭐ 6,769 · 🔀 530 · ⚡ 451/day — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, ...
-- [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) `JavaScript` ⭐ 12,829 · 🔀 1,296 · ⚡ 443/day — Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 ...
-- [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) `C` ⭐ 5,766 · 🔀 342 · ⚡ 356/day — XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)
+- [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) `Rust` ⭐ 7,525 · 🔀 959 · ⚡ 760/day
+- [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) `Rust` ⭐ 14,909 · 🔀 1,263 · ⚡ 702/day — Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript ...
+- [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) `JavaScript` ⭐ 8,791 · 🔀 264 · ⚡ 557/day — Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
+- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) `Assembly` ⭐ 6,544 · 🔀 966 · ⚡ 526/day — Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 ...
+- [nexu-io/opengame](https://github.com/nexu-io/opengame) `TypeScript` ⭐ 6,024 · 🔀 919 · ⚡ 489/day — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, ...
+- [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) `Python` ⭐ 4,921 · 🔀 450 · ⚡ 447/day — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on ...
+- [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) `Rust` ⭐ 6,934 · 🔀 549 · ⚡ 429/day — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, ...
+- [Reukix/Reloc](https://github.com/Reukix/Reloc) `Swift` ⭐ 5,046 · 🔀 1,484 · ⚡ 419/day — iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)
+- [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) `JavaScript` ⭐ 5,182 · 🔀 464 · ⚡ 362/day — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
+- [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) `C` ⭐ 5,887 · 🔀 348 · ⚡ 340/day — XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)
 
 ## 📡 Resource Radar · 资源雷达
 
@@ -38,32 +38,32 @@ Building high-leverage open source contributions and personal technical assets.
 
 **🎁 真福利精选**
 
-- [建行APP领取8元京东支付立减券](https://linux.do/t/topic/3312561)
-- [[Steam 游戏] Trivia Vault: 1980\'s Trivia](https://keylol.com/t1057416-1-1)
-- [Typora 1.14.18 破解 Markdown 文本编辑器](https://t.me/s/nodeseekc/1060641)
-- [488出 懒猫家 全球家宽超大杯 0元 1.5T流量 全球12条线路](https://t.me/s/nodeseekc/1060975)
-- [免费opu5.5 650积分](https://www.nodeloc.com/t/121020)
+- [6 亿 token](https://www.nodeseek.com/post-1113851-1)
+- [Switchmas 2026: Claim 11 free Nintendo Switch ...](https://www.indiegamebundles.com/switchmas-2026-claim-11-free-nintendo-switch-games-this-december)
+- [【Epic Games】发行商限免喜加二](https://keylol.com/t1057492-1-1)
+- [Lenovo has four more FREE Steam key drops lined ...](https://gg.deals/freebie/lenovo-has-four-more-free-steam-key-drops-lined-up-for-december)
+- [Grab 4 FREE PSN avatars to celebrate Jak and ...](https://gg.deals/freebie/grab-4-free-psn-avatars-to-celebrate-jak-and-daxters-25th-anniversary)
 
 **💰 好价速递**
 
-- [[NQ] RN 4 GB KVM VPS (Black Friday 2025) $29.98 ...](https://t.me/s/nodeseekc/1061096)
-- [【NQ】汐云（XiYun） Ryzen 9 SG 新加坡9950x尝鲜款 2.4刀 ...](https://t.me/s/nodeseekc/1061161)
-- [美国 Verizon 渠道，免费领 6 个月 Google AI Pro](https://linux.do/t/topic/3313139)
-- [14.77万起的星越L PLUS，标配和限时权益有哪些](https://post.smzdm.com/p/awwmxq4k)
-- [[KYC] 100R 代接 Claude KYC](https://www.nodeseek.com/post-1111259-1)
+- [[NQ] DartNode BF26 VPS-3 2C2G100G $19/年](https://t.me/s/nodeseekc/1063498)
+- [New Nintendo eShop deals cut prices on Cult of ...](https://gg.deals/deal/new-nintendo-eshop-deals-cut-prices-on-cult-of-the-lamb-unholy-edition-high-on-life-more)
+- [「NQ」cloudcone 2c0.7G40GB 9$](https://t.me/s/nodeseekc/1063479)
+- [【NQ】vpsnerds US-洛杉矶-3C8G-256GSSD 30刀/Y](https://t.me/s/nodeseekc/1063419)
+- [【香港新机房上线】rdp.monster 香港 VPS / Windows RDP $9.99 ...](https://www.nodeseek.com/post-1113895-1)
 
 **📦 开源推荐**
 
-- [S2Arm – 在安卓手机上，原生运行 Switch 游戏](https://www.appinn.com/s2arm)
-- [【开源自荐】SSH轻量客户端，力求小而精，占用资源极低](https://linux.do/t/topic/3313132)
-- [【开源自托管】 Mermaid 流程图编辑器 Mermaid Canvas：支持 ELK 排版 ...](https://t.me/s/nodeseekc/1061098)
-- [RUST写的win任务管理器，牛逼](https://t.me/s/nodeseekc/1061083)
-- [【尝试 NSH 多平台框架】 Codex 额度监控工具，常驻 Windows 系统托盘](https://linux.do/t/topic/3313003)
+- [Matomo — Web analytics that protects your data ...](https://matomo.org/)
+- [Metabase — Easy way for everyone in your ...](https://metabase.com/)
+- [【开源自荐】基于CodeCrafter官方开源项目的替代品OpenCrafter](https://linux.do/t/topic/3318725)
+- [Wireshark 5.0 发布](https://www.solidot.org/story?sid=86102)
+- [蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型](https://www.nodeseek.com/post-1113894-1)
 
 **🔥 社区热词 (24h)**
 
-`中国` ×103 (+9) · `4k` ×77 (+22) · `pro` ×73 (+28) · `模型` ×55 (+28) · `游戏` ×42 (+10) · `gpt` ×36 (+20) · `gemini` ×36 (+17) · `手机` ×41 (+6)
+`pro` ×100 (+50) · `中国` ×113 (+16) · `gemini` ×46 (+22) · `vps` ×38 (+24) · `游戏` ×49 (+2) · `美国` ×45 (+10) · `驱动` ×41 (+15) · `vmiss` ×33 (+27)
 
 ---
 
-*This README is auto-generated by ghm on 2026-12-06 · GitHub trending via Search API · resource digest via [freebie-radar](https://github.com/ZiChuanLan/freebie-radar).*
+*This README is auto-generated by ghm on 2026-12-07 · GitHub trending via Search API · resource digest via [freebie-radar](https://github.com/ZiChuanLan/freebie-radar).*
