@@ -6,31 +6,31 @@ Building high-leverage open source contributions and personal technical assets.
 
 *Repos created in the last 7 days, ranked by star velocity (⚡ = stars/day).*
 
-- [the-shop/mitnc](https://github.com/the-shop/mitnc) ⭐ 21,236 · 🔀 574 · ⚡ 7,085/day — MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
-- [anthropics/rattle](https://github.com/anthropics/rattle) `Rust` ⭐ 30,932 · 🔀 2,533 · ⚡ 6,282/day
-- [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) `C` ⭐ 10,272 · 🔀 1,310 · ⚡ 1,980/day — LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, ...
-- [21ar/open-ui](https://github.com/21ar/open-ui) `Swift` ⭐ 1,363 · 🔀 165 · ⚡ 1,052/day
-- [Bndrwe/bob](https://github.com/Bndrwe/bob) `Python` ⭐ 2,945 · 🔀 259 · ⚡ 800/day — 3D modeling, animation and photoreal rendering for AI agents. 189x faster than Blender on average across 31 benchmark ...
-- [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) `Python` ⭐ 2,024 · 🔀 345 · ⚡ 646/day — Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps
-- [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) `TypeScript` ⭐ 1,713 · 🔀 458 · ⚡ 641/day — Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 ...
-- [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) `C++` ⭐ 3,180 · 🔀 482 · ⚡ 533/day — Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & ...
-- [RitOnchain/opentick](https://github.com/RitOnchain/opentick) `HTML` ⭐ 1,317 · 🔀 186 · ⚡ 472/day — Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 ...
-- [julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator) `Python` ⭐ 2,231 · 🔀 5 · ⚡ 468/day — Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the ...
+- [the-shop/mitnc](https://github.com/the-shop/mitnc) ⭐ 23,013 · 🔀 639 · ⚡ 5,779/day — MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
+- [anthropics/rattle](https://github.com/anthropics/rattle) `Rust` ⭐ 32,026 · 🔀 2,655 · ⚡ 5,420/day
+- [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) `C` ⭐ 10,842 · 🔀 1,413 · ⚡ 1,757/day — LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, ...
+- [21ar/open-ui](https://github.com/21ar/open-ui) `Python` ⭐ 3,227 · 🔀 352 · ⚡ 1,415/day — A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.
+- [Bndrwe/bob](https://github.com/Bndrwe/bob) `Python` ⭐ 3,334 · 🔀 295 · ⚡ 714/day — A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.
+- [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) `Python` ⭐ 2,072 · 🔀 355 · ⚡ 503/day — Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps
+- [whstudio123/ChipCell](https://github.com/whstudio123/ChipCell) `C` ⭐ 1,020 · 🔀 201 · ⚡ 480/day — A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a ...
+- [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) `TypeScript` ⭐ 1,753 · 🔀 463 · ⚡ 479/day — Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 ...
+- [julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator) `Python` ⭐ 2,238 · 🔀 5 · ⚡ 389/day — Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the ...
+- [RitOnchain/opentick](https://github.com/RitOnchain/opentick) `HTML` ⭐ 1,421 · 🔀 196 · ⚡ 376/day — Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 ...
 
 ## 📈 Rising This Month
 
 *Created in the last 30 days, excluding those already listed above.*
 
-- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) `Python` ⭐ 39,526 · 🔀 6,629 · ⚡ 5,233/day — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any ...
-- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) `Rust` ⭐ 35,759 · 🔀 2,744 · ⚡ 1,806/day — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, ...
-- [tiann/iDroid](https://github.com/tiann/iDroid) `C++` ⭐ 18,539 · 🔀 2,104 · ⚡ 1,424/day — Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
-- [skuza-oss/vodka](https://github.com/skuza-oss/vodka) `HLSL` ⭐ 17,736 · 🔀 2,083 · ⚡ 1,132/day — VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https: ...
-- [azakhary/humanoit](https://github.com/azakhary/humanoit) `JavaScript` ⭐ 6,581 · 🔀 952 · ⚡ 956/day — Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
-- [saadkamal/opensky](https://github.com/saadkamal/opensky) `JavaScript` ⭐ 7,267 · 🔀 1,050 · ⚡ 953/day — The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text ...
-- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) `Rust` ⭐ 5,153 · 🔀 572 · ⚡ 721/day — Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini ...
-- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) `Python` ⭐ 8,388 · 🔀 919 · ⚡ 707/day — Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ...
-- [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) `Python` ⭐ 7,610 · 🔀 366 · ⚡ 669/day — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language ...
-- [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) `C` ⭐ 13,286 · 🔀 1,148 · ⚡ 662/day — The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over ...
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) `Python` ⭐ 41,107 · 🔀 6,863 · ⚡ 4,814/day — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any ...
+- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) `Rust` ⭐ 36,540 · 🔀 2,801 · ⚡ 1,758/day — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, ...
+- [tiann/iDroid](https://github.com/tiann/iDroid) `C++` ⭐ 19,553 · 🔀 2,198 · ⚡ 1,396/day — Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
+- [azakhary/humanoit](https://github.com/azakhary/humanoit) `JavaScript` ⭐ 7,069 · 🔀 1,032 · ⚡ 898/day — Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
+- [saadkamal/opensky](https://github.com/saadkamal/opensky) `JavaScript` ⭐ 7,677 · 🔀 1,134 · ⚡ 892/day — The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text ...
+- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) `Rust` ⭐ 5,654 · 🔀 640 · ⚡ 695/day — Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini ...
+- [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) `C` ⭐ 14,003 · 🔀 1,215 · ⚡ 665/day — The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over ...
+- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) `Python` ⭐ 8,475 · 🔀 934 · ⚡ 659/day — Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ...
+- [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) `Python` ⭐ 7,869 · 🔀 374 · ⚡ 637/day — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language ...
+- [rokartur/rscode](https://github.com/rokartur/rscode) `Rust` ⭐ 15,184 · 🔀 956 · ⚡ 540/day — Visual Studio Code, rebuilt in Rust
 
 ## 📡 Resource Radar · 资源雷达
 
@@ -38,32 +38,32 @@ Building high-leverage open source contributions and personal technical assets.
 
 **🎁 真福利精选**
 
-- [Epic圣诞喜加15还剩9天，没上车的先看这篇再蹲压轴](https://post.smzdm.com/p/a26q9l2p)
-- [[Steam] (DLC) The Gloaming Hand - First Light ...](https://t.me/s/freegamesnews/13820)
-- [支付宝可以白嫖点国模Token](https://t.me/s/nodeseekc/1094533)
-- [[NQ]甲骨文AMD东京存档-2](https://t.me/s/nodeseekc/1094555)
-- [送一张Panstar LAX Premium DC2 256GiB 流量抵扣券](https://t.me/s/nodeseekc/1094490)
+- [Lenovo's mystery giveaway revealed! FREE Prey ...](https://gg.deals/freebie/lenovos-mystery-giveaway-revealed-free-prey-steam-keys-will-be-up-for-grabs-later-today)
+- [12.23日周三薅羊毛清单：20元银联券、5折门票，照着时间点领就行](https://post.smzdm.com/p/ad7ogopp)
+- [限時免費API MOSS-MOVA-1.1 Beta 视频生成模型](https://www.nodeloc.com/t/123849)
+- [免費報價單、勞務報酬單產生器「台案通 QuoteTW」免註冊存 A4 PDF ...](https://free.com.tw/quotetw)
+- [QQ音乐豪华绿钻3天体验卡*5](https://linux.do/t/topic/3416727)
 
 **💰 好价速递**
 
-- [Best MacBook deal of the season still live: M5 ...](https://9to5toys.com/2026/12/22/best-macbook-deal-of-the-season-still-live-m5-air-at-999-w-holiday-delivery-300-off)
-- [送妈妈买五号100ml卖999，先分清EDP](https://post.smzdm.com/p/a26qd5w2)
-- [【出】总价 ¥90 一号三机 RakSmart $3.99 CN2 x 2 + $2.07 ...](https://www.nodeseek.com/post-1148465-1)
-- [[NQ] VIPcloud 香港三网优化 239rmb/年](https://t.me/s/nodeseekc/1095407)
-- [（80出）出DMIT LAX.AS3.Pro.TINY月付$11.90](https://www.nodeseek.com/post-1148385-1)
+- [刚刚用支付宝羊毛充值vmiss, 算下来正好8折](https://t.me/s/nodeseekc/1097765)
+- [realtoxmedia vps m 年付 13.16o 还有货](https://t.me/s/nodeseekc/1097753)
+- [【出机】Lightlayer SJ-VG04-L-A 年付9.9 💲](https://t.me/s/nodeseekc/1097723)
+- [+100 收 evoxt 马来5.65刀 500g](https://www.nodeseek.com/post-1150938-1)
+- [Steam冬促刷宝购买清单：从免费到五十块，按时间预算定就行](https://post.smzdm.com/p/awwmv3xp)
 
 **📦 开源推荐**
 
-- [【开发者自荐】TickTock，能给每条待办计时的网页任务清单，免登录可用，支持 Docker ...](https://meta.appinn.net/t/topic/99586)
-- [无中心服务器的开源组网工具 Rayfish，挑战 Tailscale、EasyTier](https://www.appinn.com/rayfish)
-- [京东开源 AnyDive 对标 OpenAI Skydive：语音实时控电脑/安卓/机器人仿真](https://www.nodeseek.com/post-1148363-1)
-- [Zen Browser v1.27.1b](https://www.ghxi.com/zenbrowser.html)
-- [Argus(Windows任务管理器) v0.9.2](https://www.ghxi.com/arguswindows.html)
+- [商汤发布 SenseNova Decision 4B 轻量级开源全模态决策与定位模型，主打“快 ...](https://www.ithome.com/1/046/560.htm)
+- [为苹果芯片 Mac 适配 Linux：开源项目 Aurora Silicon 测试版发布，支持 ...](https://www.ithome.com/1/046/553.htm)
+- [【开发者自荐】隐私相机天花板 Shot No Track |抗量子破解|拍摄免密码|可否认加密](https://meta.appinn.net/t/topic/99732)
+- [微软开源库系统 LiteBox 0.2 发布：用 Rust 在 Win10/Win11 上跑 ...](https://www.ithome.com/1/046/351.htm)
+- [【开发者自荐】RIME 输入法小狼毫图形界面配置工具：WeaselTune](https://meta.appinn.net/t/topic/99703)
 
 **🔥 社区热词 (24h)**
 
-`team` ×54 (+25) · `中国` ×57 (-21) · `pro` ×55 (+0) · `gpt` ×39 (-6) · `苹果` ×28 (+17) · `模型` ×35 (-11) · `ultra` ×27 (+15) · `成品` ×25 (+19)
+`gpt` ×54 (+15) · `pro` ×59 (+4) · `中国` ×56 (-3) · `美国` ×44 (+11) · `claude` ×41 (+8) · `vps` ×37 (+16) · `智能` ×39 (+8) · `模型` ×38 (+1)
 
 ---
 
-*This README is auto-generated by ghm on 2026-12-22 · GitHub trending via Search API · resource digest via [freebie-radar](https://github.com/ZiChuanLan/freebie-radar).*
+*This README is auto-generated by ghm on 2026-12-23 · GitHub trending via Search API · resource digest via [freebie-radar](https://github.com/ZiChuanLan/freebie-radar).*
