@@ -6,31 +6,31 @@ Building high-leverage open source contributions and personal technical assets.
 
 *Repos created in the last 7 days, ranked by star velocity (⚡ = stars/day).*
 
-- [fursonek/smooth](https://github.com/fursonek/smooth) `Rust` ⭐ 10,175 · 🔀 1,084 · ⚡ 2,747/day — A bar, home panel, Start and window switcher for Windows 11, written in Rust
-- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) `C` ⭐ 5,384 · 🔀 284 · ⚡ 1,983/day — A code-first film studio written in Blood
-- [yetone/alma](https://github.com/yetone/alma) `Go` ⭐ 7,581 · 🔀 1,164 · ⚡ 1,833/day — AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
-- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) `JavaScript` ⭐ 3,959 · 🔀 272 · ⚡ 1,467/day — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP ...
-- [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) ⭐ 2,613 · 🔀 4 · ⚡ 1,395/day — 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore ...
-- [arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter) ⭐ 3,297 · 🔀 5 · ⚡ 772/day — Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full ...
-- [ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop) `HTML` ⭐ 1,646 · 🔀 1 · ⚡ 721/day — Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple ...
-- [rysana-os/ftlc](https://github.com/rysana-os/ftlc) `C++` ⭐ 1,857 · 🔀 114 · ⚡ 624/day — FTLC is a C and C++ compiler
-- [everettjf/PocketNT](https://github.com/everettjf/PocketNT) `C++` ⭐ 1,598 · 🔀 115 · ⚡ 615/day — Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own ...
-- [canaone-ca/canada-one](https://github.com/canaone-ca/canada-one) `JavaScript` ⭐ 1,958 · 🔀 4 · ⚡ 464/day — Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.
+- [fursonek/smooth](https://github.com/fursonek/smooth) `Rust` ⭐ 11,594 · 🔀 1,269 · ⚡ 2,486/day — A bar, home panel, Start and window switcher for Windows 11, written in Rust
+- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) `C` ⭐ 6,496 · 🔀 355 · ⚡ 1,768/day — A code-first film studio written in Blood
+- [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) `TypeScript` ⭐ 1,631 · 🔀 36 · ⚡ 1,631/day — GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create ...
+- [yetone/alma](https://github.com/yetone/alma) `Go` ⭐ 7,979 · 🔀 1,245 · ⚡ 1,566/day — AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
+- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) `JavaScript` ⭐ 4,669 · 🔀 343 · ⚡ 1,276/day — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP ...
+- [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) ⭐ 3,173 · 🔀 6 · ⚡ 1,120/day — 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore ...
+- [zhinea/tinydroid](https://github.com/zhinea/tinydroid) `C` ⭐ 1,517 · 🔀 197 · ⚡ 1,068/day — An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, ...
+- [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) `Kotlin` ⭐ 1,092 · 🔀 100 · ⚡ 864/day — HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root
+- [everettjf/PocketNT](https://github.com/everettjf/PocketNT) `C++` ⭐ 2,108 · 🔀 143 · ⚡ 593/day — Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own ...
+- [rysana-os/ftlc](https://github.com/rysana-os/ftlc) `C++` ⭐ 2,002 · 🔀 128 · ⚡ 509/day — FTLC is a C and C++ compiler
 
 ## 📈 Rising This Month
 
 *Created in the last 30 days, excluding those already listed above.*
 
-- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) `Python` ⭐ 46,033 · 🔀 7,534 · ⚡ 3,375/day — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any ...
-- [anthropics/rattle](https://github.com/anthropics/rattle) `Rust` ⭐ 34,024 · 🔀 2,917 · ⚡ 3,091/day
-- [the-shop/mitnc](https://github.com/the-shop/mitnc) ⭐ 25,764 · 🔀 738 · ⚡ 2,837/day — MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric ...
-- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) `Rust` ⭐ 41,010 · 🔀 3,137 · ⚡ 1,584/day — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, ...
-- [tiann/iDroid](https://github.com/tiann/iDroid) `C++` ⭐ 22,523 · 🔀 2,517 · ⚡ 1,179/day — Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
-- [anomalyco/blood](https://github.com/anomalyco/blood) `C` ⭐ 18,823 · 🔀 781 · ⚡ 1,135/day — A stupidly fast language for building anything.
-- [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) `C` ⭐ 12,179 · 🔀 1,665 · ⚡ 1,080/day — LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, ...
-- [21ar/open-ui](https://github.com/21ar/open-ui) `Python` ⭐ 5,883 · 🔀 596 · ⚡ 797/day — A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.
-- [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) `C` ⭐ 19,198 · 🔀 1,592 · ⚡ 734/day — The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over ...
-- [saadkamal/opensky](https://github.com/saadkamal/opensky) `JavaScript` ⭐ 9,391 · 🔀 1,404 · ⚡ 685/day — The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text ...
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) `Python` ⭐ 46,761 · 🔀 7,659 · ⚡ 3,203/day — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any ...
+- [anthropics/rattle](https://github.com/anthropics/rattle) `Rust` ⭐ 34,257 · 🔀 2,950 · ⚡ 2,862/day
+- [the-shop/mitnc](https://github.com/the-shop/mitnc) ⭐ 26,028 · 🔀 743 · ⚡ 2,592/day — MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric ...
+- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) `Rust` ⭐ 41,686 · 🔀 3,187 · ⚡ 1,553/day — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, ...
+- [anomalyco/blood](https://github.com/anomalyco/blood) `C` ⭐ 21,541 · 🔀 929 · ⚡ 1,228/day — A stupidly fast language for building anything.
+- [tiann/iDroid](https://github.com/tiann/iDroid) `C++` ⭐ 23,106 · 🔀 2,573 · ⚡ 1,152/day — Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
+- [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) `C` ⭐ 12,306 · 🔀 1,679 · ⚡ 1,006/day — LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, ...
+- [21ar/open-ui](https://github.com/21ar/open-ui) `Python` ⭐ 6,290 · 🔀 704 · ⚡ 754/day — A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.
+- [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) `C` ⭐ 19,820 · 🔀 1,637 · ⚡ 731/day — The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over ...
+- [saadkamal/opensky](https://github.com/saadkamal/opensky) `JavaScript` ⭐ 9,639 · 🔀 1,452 · ⚡ 657/day — The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text ...
 
 ## 📡 Resource Radar · 资源雷达
 
@@ -38,32 +38,32 @@ Building high-leverage open source contributions and personal technical assets.
 
 **🎁 真福利精选**
 
-- [12月28日 iOS限免精选：20款无内购App，国区可下](https://post.smzdm.com/p/ak885pzr)
-- [Grab your FREE Path of Exile 2 Conquerors of ...](https://gg.deals/freebie/grab-your-free-path-of-exile-2-conquerors-of-wraeclast-mystery-box-while-you-can)
-- [Pickle 送20张重置票的活动，快去参加](https://t.me/s/nodeseekc/1109987)
-- [发个relayfor红包w](https://linux.do/t/topic/3445093)
-- [电信话费口令](https://www.nodeseek.com/post-1164050-1)
+- [Epic 喜加一：原价 9 元恐怖游戏《Together After Dark》再度免费领](https://www.ithome.com/1/049/418.htm)
+- [This brutal side-scrolling beat 'em up is now ...](https://gg.deals/freebie/this-brutal-side-scrolling-beat-em-up-is-now-free-to-keep-on-indiegala)
+- [Zlibrary新年福利，+5次下载，持续2周](https://linux.do/t/topic/3451246)
+- [12月29日 iOS限免精选：20款无内购App，国区可下](https://post.smzdm.com/p/awwwevvg)
+- [🔥 Get a FREE US Phone Number! Tested & Working!](https://www.nodeloc.com/t/124889)
 
 **💰 好价速递**
 
-- [「NQ留档」法兰克福C.Std - Mini 1C1G10G 400G/month 14.39 ...](https://t.me/s/nodeseekc/1110087)
-- [【出】 云悠 三周年 · 香港荃湾Global 2027-12-25 16:04 ...](https://t.me/s/nodeseekc/1110015)
-- [[NQ] 新机器 DediRock US NY- STORAGE $17.99/年、1.5 ...](https://t.me/s/nodeseekc/1109993)
-- [【摸完了】出PQS hinet 彰化1號 | CHG-50M-VDS-Mini](https://www.nodeseek.com/post-1164226-1)
-- [【NQ】raksmart 2.07刀双ISP硅谷落地，附（硅谷-圣何塞-洛杉矶）延迟测试 ...](https://t.me/s/nodeseekc/1110002)
+- [【NQ】V6VPS 0.48刀/月](https://www.nodeseek.com/post-1166761-1)
+- [【NQ】V6VPS 0.46刀/月](https://t.me/s/nodeseekc/1112339)
+- [Nuyek US 1C2G25G 33T流量 $11/年 性能小钢炮 NQ](https://t.me/s/nodeseekc/1112221)
+- [［NQ］3刀shandun 9929ukisp](https://t.me/s/nodeseekc/1112244)
+- [Fanatical's BYO BioWare Book Bundle lets you ...](https://gg.deals/bundle/fanaticals-byo-bioware-book-bundle)
 
 **📦 开源推荐**
 
-- [【开发者自荐】MyVNC：纯 Go + MyGo 开源原生远程桌面客户端，单窗口支持 VNC ...](https://meta.appinn.net/t/topic/100302)
-- [宇树开源 Dex5-S 灵巧手转笔和视觉遥操作技能 12 月 28 日，宇树在 X 宣布 ...](https://t.me/s/zaihuapd/46060)
-- [我就想让 Claude Code 和 Codex 互相说个话，怎么还得换个平台？](https://linux.do/t/topic/3444220)
-- [【开源推广】无界画布，让创意不止于边界](https://linux.do/t/topic/3443350)
-- [【开发者自荐】MCP Bridge：让 Jan Desktop 和 LM Studio 使用 ...](https://meta.appinn.net/t/topic/100327)
+- [安卓手机也能跑 HarmonyOS 7：开发者开源 Droidmony 项目 ...](https://www.ithome.com/1/049/253.htm)
+- [手机变电脑：PocketNT 项目爆火，免 root 让安卓跑原版 Win11 程序](https://www.ithome.com/1/049/164.htm)
+- [FoxShell —— 基于 NSGo 构建的原生开源 SSH 客户端，类 Xshell 风格 ...](https://t.me/s/nodeseekc/1111552)
+- [【Lindo 直连 L 站多端客户端】鸿蒙 Next 更新已推送，老友们久等了，请查收。](https://linux.do/t/topic/3449668)
+- [【开发者自荐】Receipt Note Lite：2.2 MB 的 Windows ...](https://meta.appinn.net/t/topic/100506)
 
 **🔥 社区热词 (24h)**
 
-`中国` ×88 (+40) · `pro` ×60 (+8) · `美国` ×51 (+15) · `vps` ×42 (+15) · `4k` ×48 (-29) · `claude` ×42 (+6) · `安全` ×34 (+22) · `手机` ×44 (-2)
+`中国` ×92 (+0) · `美国` ×78 (+25) · `pro` ×74 (+18) · `古巴` ×46 (+23) · `财经` ×49 (+16) · `第一` ×46 (+20) · `手机` ×53 (+0) · `gpt` ×47 (+11)
 
 ---
 
-*This README is auto-generated by ghm on 2026-12-28 · GitHub trending via Search API · resource digest via [freebie-radar](https://github.com/ZiChuanLan/freebie-radar).*
+*This README is auto-generated by ghm on 2026-12-29 · GitHub trending via Search API · resource digest via [freebie-radar](https://github.com/ZiChuanLan/freebie-radar).*
